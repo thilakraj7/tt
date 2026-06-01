@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* Background Image */
+.background{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    background-image:url("download.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    animation:slowZoom 20s ease-in-out infinite alternate;
+
+    z-index:-2;
+}
+
+.background::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.4);
+}
+
+@keyframes slowZoom{
+    from{
+        transform:scale(1);
+    }
+    to{
+        transform:scale(1.15);
+    }
+}
+
+/* Main Card */
+.container{
+    max-width:850px;
+    margin:20px;
+    padding:30px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    text-align:center;
+    color:white;
+
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+    font-size:3.5rem;
+    margin-bottom:20px;
+
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:0 0 25px white;
+    }
+}
+
+/* Photos */
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+
+    margin-bottom:25px;
+}
+
+.gallery img{
+    width:180px;
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    border:3px solid white;
+
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.message{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size:1.3rem;
+    line-height:1.5;
+    line-spacing:1.0;
+}
+
+/* Hearts */
+.heart{
+    position:absolute;
+    font-size:24px;
+    animation:floatHeart linear forwards;
+}
+
+@keyframes floatHeart{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="gallery">
+
+        <img src="picone.jpeg" alt="Memory 1">
+
+        <img src="pictwo.jpeg" alt="Memory 2">
+
+    </div>
+
+    <b><h1> Happy Birthday namiii</h1></b>
+
+    <div class="message">
+
+        Happy Birthday ❤️
+
+        <br><br>
+
+        May your day be filled with happiness,
+        laughter, love and beautiful memories.
+
+        <br><br>
+
+        Thank you for being such an amazing
+        person in my life.
+
+        <br><br>
+
+        I'm sorry for every moment I made
+        you cry or disappointed you.
+
+        <br><br>
+
+        I hope you can forgive my mistakes,
+        and I promise to keep trying to make
+        you smile every day.
+
+        <br><br>
+
+        ❤️ Have the Most Wonderful Birthday ❤️
+
+    </div>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.animationDuration=
+    (Math.random()*5+5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart,400);
+
+</script>
+
+</body>
+</html>

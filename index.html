@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Surprise ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    color:#ff4081;
+    margin-bottom:30px;
+    font-size:3rem;
+}
+
+/* Replace photo.jpg with your image */
+.photo{
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:20px;
+
+    animation: zoomEffect 3s ease-in-out infinite;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+@keyframes zoomEffect{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.1);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+button{
+    margin-top:30px;
+    padding:15px 40px;
+    font-size:1.2rem;
+    border:none;
+    border-radius:50px;
+    background:#ff4081;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <B>
+
+    <h1>❤️ HAPPY BIRTHDAY NAMII ❤️</h1></B>
+
+    <img src="photo.jpg" class="photo" alt="Special Photo">
+
+    <br>
+
+    <button onclick="window.location.href='birthday.html'">
+        Surprise 🎁
+    </button>
+
+</div>
+
+</body>
+</html>
